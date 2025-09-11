@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body class="body">
+           <input style="display: none;" id="light" type="checkbox">
+    <div class="main">
+
+        <div class="sec1">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <img src="download (1).jpeg" alt="">
+                <h1>Character Counter</h1>
+                </div>
+                <button>
+                <label for="light"><img src="download.jpeg" alt=""></label>
+                </button>
+            
+        </div>
+
+        <div class="sec2">
+            <h2>Analyze your text in real-time.</h2>
+            <div class="input-container">
+                <textarea class="input-field" placeholder="Start typing here... (or paste your text)"
+                    rows="8"></textarea>
+            </div>
+        </div>
+
+        <div class="sec3">
+            <div class="sec3a">
+                <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                    <input id="ExcludeSpace" type="checkbox">
+                    <label for="ExcludeSpace"><p>Exclude space</p></label>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                    <input id="Limit" type="checkbox">
+                    <label for="Limit"><p>Set Character Limit</p></label>
+                </div>
+            </div>
+
+            <p class="sec3b">Approx reading time : <span class="time"> > 1</span> Mint</p>
+
+        </div>
+
+        <div class="sec4">
+
+            <div class="sec4a">
+                <h3 id="totalChar">00</h3>
+                <p>Total Character</p>
+            </div>
+            <div class="sec4b">
+                <h3 id="totalWords">00</h3>
+                <p>Words Counter</p>
+            </div>
+            <div class="sec4c">
+                <h3 id="totalSentence">00</h3>
+                <p>Sentence Counter</p>
+            </div>
+
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">A</p>
+                <progress class="densityA" value="0" max=""> </progress>
+
+                <p class="countA">0</p>
+                <p class="percentageA">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">B</p>
+                <progress class="densityB" value="0" max=""> </progress>
+
+                <p class="countB">0</p>
+                <p class="percentageB">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">C</p>
+                <progress class="densityC" value="0" max=""> </progress>
+
+                <p class="countC">0</p>
+                <p class="percentageC">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">D</p>
+                <progress class="densityD" value="0" max=""> </progress>
+
+                <p class="countD">0</p>
+                <p class="percentageD">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">E</p>
+                <progress class="densityE" value="0" max=""> </progress>
+
+                <p class="countE">0</p>
+                <p class="percentageE">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">F</p>
+                <progress class="densityF" value="0" max=""> </progress>
+
+                <p class="countF">0</p>
+                <p class="percentageF">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">G</p>
+                <progress class="densityG" value="0" max=""> </progress>
+
+                <p class="countG">0</p>
+                <p class="percentageG">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">H</p>
+                <progress class="densityH" value="0" max=""> </progress>
+
+                <p class="countH">0</p>
+                <p class="percentageH">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">I</p>
+                <progress class="densityI" value="0" max=""> </progress>
+
+                <p class="countI">0</p>
+                <p class="percentageI">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">j</p>
+                <progress class="densityJ" value="0" max=""> </progress>
+
+                <p class="countJ">0</p>
+                <p class="percentageJ">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">K</p>
+                <progress class="densityK" value="0" max=""> </progress>
+
+                <p class="countK">0</p>
+                <p class="percentageK">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">L</p>
+                <progress class="densityL" value="0" max=""> </progress>
+
+                <p class="countL">0</p>
+                <p class="percentageL">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">M</p>
+                <progress class="densityM" value="0" max=""> </progress>
+
+                <p class="countM">0</p>
+                <p class="percentageM">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">N</p>
+                <progress class="densityN" value="0" max=""> </progress>
+
+                <p class="countN">0</p>
+                <p class="percentageN">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">O</p>
+                <progress class="densityO" value="0" max=""> </progress>
+
+                <p class="countO">0</p>
+                <p class="percentageO">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">P</p>
+                <progress class="densityP" value="0" max=""> </progress>
+
+                <p class="countP">0</p>
+                <p class="percentageP">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">Q</p>
+                <progress class="densityQ" value="0" max=""> </progress>
+
+                <p class="countQ">0</p>
+                <p class="percentageQ">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">R</p>
+                <progress class="densityR" value="0" max=""> </progress>
+
+                <p class="countR">0</p>
+                <p class="percentageR">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">S</p>
+                <progress class="densityS" value="0" max=""> </progress>
+
+                <p class="countS">0</p>
+                <p class="percentageS">0</p>
+            </div>
+        </div>
+
+        <div style="display: flex;" class="letter-section">
+            <div class="letter-item">
+                <p class="letter">T</p>
+                <progress class="densityT" value="0" max=""> </progress>
+                <p class="countT">0</p>
+                <p class="percentageT">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">U</p>
+                <progress class="densityU" value="0" max=""> </progress>
+
+                <p class="countU">0</p>
+                <p class="percentageU">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">V</p>
+                <progress class="densityV" value="0" max=""> </progress>
+
+                <p class="countV">0</p>
+                <p class="percentageV">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">W</p>
+                <progress class="densityW" value="0" max=""> </progress>
+
+                <p class="countW">0</p>
+                <p class="percentageW">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">X</p>
+                <progress class="densityX" value="0" max=""> </progress>
+
+                <p class="countX">0</p>
+                <p class="percentageX">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">Y</p>
+                <progress class="densityY" value="0" max=""> </progress>
+
+                <p class="countY">0</p>
+                <p class="percentageY">0</p>
+            </div>
+        </div>
+
+        <div class="letter-section">
+            <div class="letter-item">
+                <p class="letter">Z</p>
+                <progress class="densityZ" value="0" max=""> </progress>
+
+                <p class="countZ">0</p>
+                <p class="percentageZ">0</p>
+            </div>
+        </div>
+
+
+
+
+    </div>
+
+
+
+    <script>
+
+
+
+        const writenValue = document.querySelector(".input-field")
+        let char = document.getElementById("totalChar")
+        let space = document.getElementById("ExcludeSpace")
+        function func1() {
+            if (space.checked) {
+                let inputString = writenValue.value
+                let newInputString = inputString.replace(/ /g, "")
+                char.textContent = newInputString.length
+            }
+            else {
+                let inputString = writenValue.value
+                char.textContent = inputString.length
+            }
+        }
+        writenValue.addEventListener("input", func1)
+
+
+
+
+        let words = document.getElementById("totalWords")
+
+        writenValue.addEventListener("input", () => {
+            let totalword = writenValue.value.replace(/  /g, " ").split(" ").length - 1
+            words.textContent = totalword
+            let time = document.querySelector(".time")
+            let readingTime = Math.ceil(totalword / 100)
+            time.textContent = readingTime
+        })
+
+
+
+        let Sentence = document.getElementById("totalSentence")
+
+        writenValue.addEventListener("input", () => {
+            let totalSentence = writenValue.value.split(".").length - 1
+            Sentence.textContent = totalSentence
+        })
+
+        let aCount = document.querySelector(".densityA");
+        let bCount = document.querySelector(".densityB");
+        let cCount = document.querySelector(".densityC");
+        let dCount = document.querySelector(".densityD");
+        let eCount = document.querySelector(".densityE");
+        let fCount = document.querySelector(".densityF");
+        let gCount = document.querySelector(".densityG");
+        let hCount = document.querySelector(".densityH");
+        let iCount = document.querySelector(".densityI");
+        let jCount = document.querySelector(".densityJ");
+        let kCount = document.querySelector(".densityK");
+        let lCount = document.querySelector(".densityL");
+        let mCount = document.querySelector(".densityM");
+        let nCount = document.querySelector(".densityN");
+        let oCount = document.querySelector(".densityO");
+        let pCount = document.querySelector(".densityP");
+        let qCount = document.querySelector(".densityQ");
+        let rCount = document.querySelector(".densityR");
+        let sCount = document.querySelector(".densityS");
+        let tCount = document.querySelector(".densityT");
+        let uCount = document.querySelector(".densityU");
+        let vCount = document.querySelector(".densityV");
+        let wCount = document.querySelector(".densityW");
+        let xCount = document.querySelector(".densityX");
+        let yCount = document.querySelector(".densityY");
+        let zCount = document.querySelector(".densityZ");
+
+
+
+
+        let arr = [aCount, bCount, cCount, dCount, eCount, fCount, gCount
+            , hCount, iCount, jCount, kCount, lCount, mCount, nCount, oCount,
+            pCount, qCount, rCount, sCount, tCount, uCount, vCount, wCount, xCount,
+            yCount, zCount]
+
+
+        writenValue.addEventListener("input", function () {
+            let text = writenValue.value.toLowerCase();
+
+            for (let i = 0; i < arr.length; i++) {
+                arr[i].value = 0;
+            }
+
+            let totalLetters = 0;
+            for (let i = 0; i < text.length; i++) {
+                if (text[i] === "a" || text[i] === "b" || text[i] === "c" || text[i] === "d" ||
+                    text[i] === "e" || text[i] === "f" || text[i] === "g" || text[i] === "h" ||
+                    text[i] === "i" || text[i] === "j" || text[i] === "k" || text[i] === "l" ||
+                    text[i] === "m" || text[i] === "n" || text[i] === "o" || text[i] === "p" ||
+                    text[i] === "q" || text[i] === "r" || text[i] === "s" || text[i] === "t" ||
+                    text[i] === "u" || text[i] === "v" || text[i] === "w" || text[i] === "x" ||
+                    text[i] === "y" || text[i] === "z") {
+                    totalLetters++;
+                }
+            }
+
+            for (let i = 0; i < arr.length; i++) {
+                arr[i].max = totalLetters;
+            }
+
+            for (let i = 0; i < text.length; i++) {
+                let charCode = text.charCodeAt(i);
+                if (charCode >= 97 && charCode <= 122) {
+                    arr[charCode - 97].value++;
+                }
+            }
+        });
+
+        let totalA = document.querySelector(".countA")
+        let totalB = document.querySelector(".countB")
+        let totalC = document.querySelector(".countC")
+        let totalD = document.querySelector(".countD")
+        let totalE = document.querySelector(".countE")
+        let totalF = document.querySelector(".countF")
+        let totalG = document.querySelector(".countG")
+        let totalH = document.querySelector(".countH")
+        let totalI = document.querySelector(".countI")
+        let totalJ = document.querySelector(".countJ")
+        let totalK = document.querySelector(".countK")
+        let totalL = document.querySelector(".countL")
+        let totalM = document.querySelector(".countM")
+        let totalN = document.querySelector(".countN")
+        let totalO = document.querySelector(".countO")
+        let totalP = document.querySelector(".countP")
+        let totalQ = document.querySelector(".countQ")
+        let totalR = document.querySelector(".countR")
+        let totalS = document.querySelector(".countS")
+        let totalT = document.querySelector(".countT")
+        let totalU = document.querySelector(".countU")
+        let totalV = document.querySelector(".countV")
+        let totalW = document.querySelector(".countW")
+        let totalX = document.querySelector(".countX")
+        let totalY = document.querySelector(".countY")
+        let totalZ = document.querySelector(".countZ")
+
+        let arrChar = [totalA, totalB, totalC, totalD, totalE, totalF, totalG, totalH,
+            totalI, totalJ, totalK, totalL, totalM, totalN, totalO, totalP, totalQ,
+            totalR, totalS, totalT, totalU, totalV, totalW, totalX, totalY, totalZ];
+
+        writenValue.addEventListener("input", () => {
+            let text = writenValue.value.toLowerCase();
+
+            arrChar.forEach(element => element.textContent = 0);
+
+            let values = {}
+
+            for (i = 0; i < text.length; i++) {
+                const letter = text[i]
+
+                if (letter >= 'a' && letter <= 'z') {
+                    const chars = letter.charCodeAt(0) - 97;
+
+                    if (values[letter] === undefined) {
+                        values[letter] = 1
+                    }
+                    else {
+                        values[letter] = values[letter] + 1
+                    }
+
+                    arrChar[chars].textContent = values[letter];
+                }
+            }
+
+
+            let top = Object.entries(values);
+            top.sort((a, b) => b[1] - a[1]);
+            let top5Letters = top.slice(0, 5).map(item => item[0]);
+
+
+
+            let letterSections = document.querySelectorAll('.letter-item');
+
+            for (let i = 0; i < letterSections.length; i++) {
+                let currentLetter = String.fromCharCode(97 + i);
+
+                if (!top5Letters.includes(currentLetter)) {
+                    letterSections[i].style.display = "none";
+                } else {
+                    letterSections[i].style.display = "flex";
+                }
+            }
+        });
+
+
+        let pA = document.querySelector(".percentageA");
+        let pB = document.querySelector(".percentageB");
+        let pC = document.querySelector(".percentageC");
+        let pD = document.querySelector(".percentageD");
+        let pE = document.querySelector(".percentageE");
+        let pF = document.querySelector(".percentageF");
+        let pG = document.querySelector(".percentageG");
+        let pH = document.querySelector(".percentageH");
+        let pI = document.querySelector(".percentageI");
+        let pJ = document.querySelector(".percentageJ");
+        let pK = document.querySelector(".percentageK");
+        let pL = document.querySelector(".percentageL");
+        let pM = document.querySelector(".percentageM");
+        let pN = document.querySelector(".percentageN");
+        let pO = document.querySelector(".percentageO");
+        let pP = document.querySelector(".percentageP");
+        let pQ = document.querySelector(".percentageQ");
+        let pR = document.querySelector(".percentageR");
+        let pS = document.querySelector(".percentageS");
+        let pT = document.querySelector(".percentageT");
+        let pU = document.querySelector(".percentageU");
+        let pV = document.querySelector(".percentageV");
+        let pW = document.querySelector(".percentageW");
+        let pX = document.querySelector(".percentageX");
+        let pY = document.querySelector(".percentageY");
+        let pZ = document.querySelector(".percentageZ");
+
+        let arrPer = [pA,pB,pC,pD,pE,pF,pG,pH,pI,pJ,pK,pL,pM,pN,pO,pP,pQ,pR,pS,pT,pU,pV,pW,pX,pY,pZ]
+
+writenValue.addEventListener("input", () => {
+    let text = writenValue.value.toLowerCase();
+    let totalLetters = 0;
+    
+    for (let i = 0; i < text.length; i++) {
+        if (text[i] >= 'a' && text[i] <= 'z') {
+            totalLetters++;
+        }
+    }
+
+    for (let i = 0; i < arrChar.length; i++) {
+        let charCount = parseInt(arrChar[i].textContent) || 0;
+        let percentage = totalLetters > 0 ? Math.floor((charCount / totalLetters) * 100) : 0;
+        arrPer[i].textContent = `\(${percentage}\%\)`;
+    }
+});
+
+
+
+
+
+    </script>
+</body>
+</html>
