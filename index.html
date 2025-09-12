@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="style.css">
 
 <body class="body">
-    <input style="display: none;" id="light" type="checkbox">
+    <input class="theme" style="display: none;" id="light" type="checkbox">
     <div class="main">
 
         <div class="sec1">
@@ -17,10 +17,11 @@
                 <img src="download (1).jpeg" alt="">
                 <h1>Character Counter</h1>
             </div>
+            <div >
             <button>
-                <label for="light"><img src="download.jpeg" alt=""></label>
+                <label  class="theme-image-lable" for="light"> <img class="theme-image" src="download.jpeg" alt=""> </label>
             </button>
-
+            </div>
         </div>
 
         <div class="sec2">
@@ -73,12 +74,9 @@
 
     </div>
 
-
-
     <script>
-
-
-
+        let themeImageLable = document.querySelector(".theme-image-lable")
+        let theme = document.querySelector(".theme")
         const writenValue = document.querySelector(".input-field")
         let char = document.getElementById("totalChar")
         let excludeSpace = document.getElementById("ExcludeSpace")
@@ -96,13 +94,13 @@
                 char.textContent = inputString.length
             }
 
-            let totalword = writenValue.value.replace(/  /g, " ").split(" ").length - 1
+            let totalword = writenValue.value.replace(/  /g, " ").split(" ").length 
             words.textContent = totalword
             let time = document.querySelector(".time")
             let readingTime = Math.ceil(totalword / 100)
             time.textContent = readingTime;
 
-            let totalSentence = writenValue.value.split(".").length - 1
+            let totalSentence = writenValue.value.split(".").length -1
             Sentence.textContent = totalSentence
 
             const lowered = inputString.toLowerCase()
@@ -139,13 +137,25 @@
         </div>`
         
     }
-   
+
+  
 
     const letterSec = document.querySelector(".letter-group")
     letterSec.innerHTML = html
     
 }
         writenValue.addEventListener("input", func1)
+
+
+
+    theme.addEventListener("change" ,() => {
+        if(theme.checked){
+        themeImageLable.innerHTML = `<label  class="theme-image-lable" for="light"> <img src="moonicon.png" alt=""></label>`;
+        }
+        else{
+            themeImageLable.innerHTML = `<label  class="theme-image-lable" for="light"> <img class="theme-image" src="download.jpeg" alt=""> </label>`
+        }
+    });
 
 
     </script>

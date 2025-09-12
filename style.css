@@ -18,6 +18,17 @@
     --text:black;
     --input:#dedede;
     --writen:black;
+    
+}
+#light:checked ~ .theme-image{
+    background-image: url(image2.png);
+}
+.theme-image{
+    background-image: url(download.jpeg);
+}
+.image{
+    opacity: 1;
+    
 }
 
 .body{
