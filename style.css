@@ -199,15 +199,19 @@
      }
 }
 
-.letter-item{
-    display: none;
+.letter-section{
+    display: flex;
+    flex-direction: row;
     align-items: center;
+    justify-content: center;
     gap: 1rem;
-    margin-top: 1rem;
+    margin-top: 2rem;
+    width: 50rem;
 }
 
 progress {
   -webkit-appearance: none;
+  width: 50rem;
 }
 
 
@@ -234,7 +238,7 @@ progress {
         width: 55rem;
     }
     
-    .letter-item progress {
+    .letter-section progress {
         width: 45rem;
     }
 }
@@ -267,7 +271,7 @@ progress {
         gap: 5rem;
     }
     
-    .letter-item progress {
+    .letter-section progress {
         width: 40rem;
     }
 }
@@ -301,7 +305,7 @@ progress {
         padding: 1.5rem 2rem 1.5rem 1rem;
     }
     
-    .letter-item progress {
+    .letter-section progress {
         width: 35rem;
     }
 }
@@ -340,7 +344,7 @@ progress {
         padding: 1.5rem 1.5rem 1.5rem 1rem;
     }
     
-    .letter-item progress {
+    .letter-section progress {
         width: 30rem;
     }
 }
@@ -420,7 +424,7 @@ progress {
         font-size: 0.8rem !important;
     }
     
-    .letter-item progress {
+    .letter-section progress {
         width: 25rem;
     }
 }
@@ -460,7 +464,7 @@ progress {
         padding: 0.8rem;
     }
     
-    .letter-item progress {
+    .letter-section progress {
         width: 20rem;
     }
 }
@@ -552,12 +556,12 @@ progress {
         font-size: 0.9rem !important;
     }
     
-    .letter-item {
+    .letter-section {
         width: 100%;
         padding: 0 1rem;
     }
     
-    .letter-item progress {
+    .letter-section progress {
         width: 15rem;
     }
 }
@@ -600,7 +604,7 @@ progress {
         font-size: 1.5rem !important;
     }
     
-    .letter-item progress {
+    .letter-section progress {
         width: 12rem;
     }
 }
