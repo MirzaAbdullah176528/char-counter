@@ -21,9 +21,9 @@
     
 }
 
-
 .body{
     background-color: var(--primary-color);
+    height: 100vh;
 }
 .main{
     display: flex;
@@ -35,10 +35,13 @@
     padding: 1rem 0rem;
 }
 
+
 .sec1{
     display: flex;
     align-items: center;
-    gap: 44rem;
+    justify-content: space-between;
+    width: 60rem;
+    max-width: 90vw;
 
     & img{
         width: 2.2rem;
@@ -48,11 +51,15 @@
         font-size:1.4rem ;
         font-weight: 500;
     }
-
-   
 }
 
+.sec3p{
+    font-weight: 400;
+}
 
+.sec3b{
+    font-weight: 400
+}
 .sec2{
     display: flex;
     flex-direction: column;
@@ -77,46 +84,49 @@
     }
 }
 .input-container {
-            width: 60rem;
-        }
+    width: 60rem;
+    max-width: 90vw;
+}
 
-        .input-field {
-            width: 100%;
-            height: 200px;
-            background-color: var(--input);
-            border: 2px solid #404047;
-            border-radius: 12px;
-            padding: 20px;
-            color: var(--writen);
-            font-size: 16px;
-            font-family: inherit;
-            resize: vertical;
-            outline: none;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-        }
+.input-field {
+    width: 100%;
+    height: 200px;
+    background-color: var(--input);
+    border: 2px solid #404047;
+    border-radius: 12px;
+    padding: 20px;
+    color: var(--writen);
+    font-size: 16px;
+    font-family: inherit;
+    resize: vertical;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
 .input-field::-webkit-scrollbar {
-            width: 8px;
-        }
+    width: 8px;
+}
 
-        .input-field::-webkit-scrollbar-track {
-            background: #1a1a1a;
-            border-radius: 4px;
-        }
+.input-field::-webkit-scrollbar-track {
+    background: #1a1a1a;
+    border-radius: 4px;
+}
 
-        .input-field::-webkit-scrollbar-thumb {
-            background: #404047;
-            border-radius: 4px;
-        }
+.input-field::-webkit-scrollbar-thumb {
+    background: #404047;
+    border-radius: 4px;
+}
 
-        .input-field::-webkit-scrollbar-thumb:hover {
-            background: #52525b;
-        }
+.input-field::-webkit-scrollbar-thumb:hover {
+    background: #52525b;
+}
 
 .sec3{
     display: flex;
     align-items: center;
-    gap: 28rem;
+    justify-content: space-between;
+    width: 60rem;
+    max-width: 90vw;
     margin-top: -1.5rem;
     font-weight: 200;
     font-size: 1rem;
@@ -124,22 +134,21 @@
     & .sec3a{
         display: flex;
         align-items: center;
-    }
-    & .sec3a >div:last-child{
-        margin-left:2rem ;
+        gap: 2rem;
     }
     & input{
         opacity: 0.5;
     }
-
 }
+
 .sec4{
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
     margin-top: 3rem;
-    gap: 5rem;
     margin-bottom: 5rem;
+    width: 60rem;
+    max-width: 90vw;
 
      & .sec4a{
         display: flex;
@@ -150,7 +159,6 @@
         padding: 2rem 2.5rem  2rem 1rem;
         border-radius: 1rem;
 
-     
       & h3{
       color: #1a1a1a;
       font-size:2rem ;
@@ -190,7 +198,6 @@
         padding: 2rem 2.5rem  2rem 1rem;
         border-radius: 1rem;
         
-     
       & h3{
       color: #1a1a1a;
       font-size:2rem ;
@@ -209,15 +216,14 @@
     justify-content: center;
     gap: 1rem;
     margin-top: 2rem;
-    width: 50rem;
+    width: 60rem;
+    max-width: 90vw;
 }
 
 progress {
   -webkit-appearance: none;
   width: 50rem;
 }
-
-
 
 ::-webkit-progress-bar {
     background-color: #484343;
@@ -227,7 +233,6 @@ progress {
     background-color: purple;
 }
 
-
 @media only screen and (max-width: 1400px) {
     .main {
         width: 100vw;
@@ -236,26 +241,23 @@ progress {
     }
     
     .sec1 {
-        gap: min(35rem, 60vw);
-        width: 100%;
-        justify-content: space-between;
-        padding: 0 2rem;
+        width: min(60rem, 90vw);
     }
     
     .sec3 {
-        gap: min(20rem, 40vw);
-        width: 100%;
-        justify-content: space-between;
-        padding: 0 2rem;
+        width: min(60rem, 90vw);
+    }
+    
+    .sec4 {
+        width: min(60rem, 90vw);
     }
     
     .input-container {
-        width: min(55rem, 90vw);
-        max-width: 90vw;
+        width: min(60rem, 90vw);
     }
     
     .letter-section {
-        width: min(50rem, 85vw);
+        width: min(60rem, 90vw);
     }
     
     .letter-section progress {
@@ -276,10 +278,7 @@ progress {
     }
     
     .sec1 {
-        gap: min(25rem, 50vw);
-        width: 100%;
-        justify-content: space-between;
-        padding: 0 2rem;
+        width: min(55rem, 85vw);
     }
     
     .sec2 h2 {
@@ -289,25 +288,24 @@ progress {
     }
     
     .input-container {
-        width: min(50rem, 85vw);
-        max-width: 85vw;
+        width: min(55rem, 85vw);
     }
     
     .sec3 {
-        gap: min(15rem, 35vw);
-        width: 100%;
-        justify-content: space-between;
-        padding: 0 2rem;
+        width: min(55rem, 85vw);
+
+        & p{
+            font-size: 0.9rem;
+        }
     }
     
     .sec4 {
-        gap: 5rem;
-        width: 100%;
-        padding: 0 1rem;
+        width: min(55rem, 85vw);
+        gap: 2rem;
     }
     
     .letter-section {
-        width: min(45rem, 80vw);
+        width: min(55rem, 85vw);
     }
     
     .letter-section progress {
@@ -317,8 +315,11 @@ progress {
 
 @media only screen and (max-width: 1000px) {
     .sec1 {
-        gap: min(20rem, 45vw);
-        padding: 0 1.5rem;
+        width: min(50rem, 80vw);
+    }
+    .body{
+        background-color: var(--primary-color);
+        height: 130%\;
     }
     
     .sec2 h2 {
@@ -328,18 +329,16 @@ progress {
     }
     
     .input-container {
-        width: min(45rem, 80vw);
-        max-width: 80vw;
+        width: min(50rem, 80vw);
     }
     
     .sec3 {
-        gap: min(12rem, 30vw);
-        padding: 0 1.5rem;
+        width: min(50rem, 80vw);
     }
     
     .sec4 {
-        gap: 3rem;
-        padding: 0 1rem;
+        width: min(50rem, 80vw);
+        gap: 1.5rem;
     }
     
     .sec4 .sec4a, .sec4 .sec4b, .sec4 .sec4c {
@@ -348,7 +347,7 @@ progress {
     }
     
     .letter-section {
-        width: min(40rem, 75vw);
+        width: min(50rem, 80vw);
     }
     
     .letter-section progress {
@@ -356,10 +355,18 @@ progress {
     }
 }
 
+@media only screen and (max-width:950px) {
+    .sec3>p{
+        font-size: 0.8rem;
+    }    
+    .sec3p{
+        font-size: 0.8rem !important;
+    }
+}
+
 @media only screen and (max-width: 800px) {
     .sec1 {
-        gap: min(15rem, 35vw);
-        padding: 0 1rem;
+        width: min(45rem, 75vw);
     }
     
     .sec1 h1 {
@@ -373,19 +380,17 @@ progress {
     }
     
     .input-container {
-        width: min(40rem, 75vw);
-        max-width: 75vw;
+        width: min(45rem, 75vw);
     }
     
     .sec3 {
-        gap: min(10rem, 25vw);
+        width: min(45rem, 75vw);
         font-size: min(0.9rem, 3vw);
-        padding: 0 1rem;
     }
     
     .sec4 {
-        gap: 2.5rem;
-        padding: 0 1rem;
+        width: min(45rem, 75vw);
+        gap: 1rem;
     }
     
     .sec4 .sec4a, .sec4 .sec4b, .sec4 .sec4c {
@@ -394,7 +399,7 @@ progress {
     }
     
     .letter-section {
-        width: min(35rem, 70vw);
+        width: min(45rem, 75vw);
     }
     
     .letter-section progress {
@@ -417,10 +422,7 @@ progress {
     }
     
     .sec1 {
-        gap: min(12rem, 30vw);
-        padding: 1rem 0.5rem;
-        width: 100%;
-        justify-content: space-between;
+        width: min(40rem, 90vw);
     }
     
     .sec1 h1 {
@@ -435,9 +437,7 @@ progress {
     }
     
     .input-container {
-        width: min(35rem, 90vw);
-        max-width: 90vw;
-        padding: 0 0.5rem;
+        width: min(40rem, 90vw);
     }
     
     .input-field {
@@ -453,29 +453,23 @@ progress {
     }
     
     .sec3 {
-        gap: min(8rem, 20vw);
+        width: min(40rem, 90vw);
         font-size: min(0.85rem, 3vw);
-        flex-wrap: wrap;
-        justify-content: center;
-        padding: 0 0.5rem;
-        width: 100%;
     }
     
-    .sec3a > div:last-child {
-        margin-left: 1rem;
+    .sec3a {
+        gap: 1rem;
     }
     
     .sec3b {
         font-size: min(0.8rem, 3vw);
-        margin-top: 1rem;
     }
     
     .sec4 {
-        gap: 2rem;
+        width: min(40rem, 90vw);
+        gap: 1rem;
         flex-wrap: wrap;
-        justify-content: center;
-        width: 100%;
-        padding: 0 0.5rem;
+        justify-content: space-between;
     }
     
     .sec4 .sec4a, .sec4 .sec4b, .sec4 .sec4c {
@@ -483,7 +477,6 @@ progress {
         height: auto;
         min-height: 4rem;
         padding: 1rem;
-        margin: 0.5rem;
     }
     
     .sec4 h3 {
@@ -495,8 +488,7 @@ progress {
     }
     
     .letter-section {
-        width: min(30rem, 85vw);
-        max-width: 85vw;
+        width: min(40rem, 90vw);
     }
     
     .letter-section progress {
@@ -510,10 +502,7 @@ progress {
     }
     
     .sec1 {
-        gap: min(8rem, 25vw);
-        justify-content: center;
-        padding: 0 0.5rem;
-        flex-wrap: wrap;
+        width: min(35rem, 95vw);
     }
     
     .sec1 img {
@@ -526,9 +515,7 @@ progress {
     }
     
     .input-container {
-        width: min(30rem, 95vw);
-        max-width: 95vw;
-        padding: 0 0.5rem;
+        width: min(35rem, 95vw);
     }
     
     .input-field {
@@ -539,9 +526,12 @@ progress {
     }
     
     .sec3 {
-        gap: min(5rem, 15vw);
+        width: min(35rem, 95vw);
         font-size: min(0.8rem, 3vw);
-        padding: 0 0.5rem;
+    }
+    
+    .sec4 {
+        width: min(35rem, 95vw);
     }
     
     .sec4 .sec4a, .sec4 .sec4b, .sec4 .sec4c {
@@ -550,7 +540,7 @@ progress {
     }
     
     .letter-section {
-        width: min(25rem, 90vw);
+        width: min(35rem, 95vw);
     }
     
     .letter-section progress {
@@ -567,12 +557,10 @@ progress {
     }
     
     .sec1 {
-        gap: min(5rem, 15vw);
-        padding: 1.5rem 0.5rem;
-        flex-wrap: wrap;
-        justify-content: center;
+        width: min(30rem, 95vw);
+        flex-direction: column;
+        gap: 1rem;
         text-align: center;
-        width: 100%;
     }
     
     .sec1 h1 {
@@ -590,9 +578,7 @@ progress {
     }
     
     .input-container {
-        width: min(25rem, 98vw);
-        max-width: 98vw;
-        padding: 0 0.25rem;
+        width: min(30rem, 95vw);
     }
     
     .input-field {
@@ -608,12 +594,11 @@ progress {
     }
     
     .sec3 {
+        width: min(30rem, 95vw);
         flex-direction: column;
         gap: 1.5rem;
         font-size: min(0.75rem, 3vw);
         text-align: center;
-        width: 100%;
-        padding: 0 0.5rem;
     }
     
     .sec3a {
@@ -621,25 +606,20 @@ progress {
         gap: 2rem;
     }
     
-    .sec3a > div:last-child {
-        margin-left: 0;
-    }
-    
     .sec3b {
         margin-top: 0;
     }
     
     .sec4 {
+        width: min(30rem, 95vw);
         flex-direction: column;
         gap: 1.5rem;
         margin-top: 2rem;
-        width: 100%;
-        padding: 0 0.5rem;
     }
     
     .sec4 .sec4a, .sec4 .sec4b, .sec4 .sec4c {
-        width: min(20rem, 95vw);
-        max-width: 95vw;
+        width: 100%;
+        max-width: min(20rem, 95vw);
         height: 3rem;
         display: flex;
         flex-direction: row;
@@ -657,9 +637,7 @@ progress {
     }
     
     .letter-section {
-        width: 100%;
-        max-width: 98vw;
-        padding: 0 0.5rem;
+        width: min(30rem, 95vw);
     }
     
     .letter-section progress {
@@ -667,70 +645,9 @@ progress {
         flex-shrink: 1;
     }
 }
-
-@media screen and (max-width: 400px) {
-    .main {
-        padding: 0.25rem;
-        width: 100vw;
-        overflow-x: hidden;
-    }
-    
-    .sec1 {
-        gap: min(3rem, 10vw);
-        padding: 0 0.25rem;
-    }
-    
-    .sec2 h2 {
-        font-size: min(1.3rem, 6vw);
-        width: min(12rem, 95vw);
-    }
-    
-    .input-container {
-        width: min(20rem, 99vw);
-        max-width: 99vw;
-        padding: 0 0.25rem;
-    }
-    
-    .input-field {
-        height: 80px;
-        padding: 8px;
-        font-size: 12px;
-        width: 100%;
-        box-sizing: border-box;
-    }
-    
-    .sec3 {
-        font-size: min(0.7rem, 3vw);
-        padding: 0 0.25rem;
-    }
-    
-    .sec3a {
-        gap: 1rem;
-    }
-    
-    .sec4 .sec4a, .sec4 .sec4b, .sec4 .sec4c {
-        width: min(18rem, 98vw);
-        max-width: 98vw;
-        padding: 0.8rem 1rem;
-    }
-    
-    #totalChar, #totalWords, #totalSentence {
-        font-size: min(1.5rem, 6vw) !important;
-    }
-    
-    .letter-section {
-        width: min(20rem, 99vw);
-        max-width: 99vw;
-        padding: 0 0.25rem;
-    }
-    
-    .letter-section progress {
-        width: min(12rem, 35vw);
-        flex-shrink: 1;
-    }
+.moon-img{
+    width: 0.05rem;
 }
-
-
 @media screen and (max-width: 1400px) {
     body, .body {
         overflow-x: hidden;

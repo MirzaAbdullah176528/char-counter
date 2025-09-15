@@ -8,8 +8,9 @@
 </head>
 <link rel="stylesheet" href="style.css">
 
+<input class="theme" style="display: none;" id="light" type="checkbox">
 <body class="body">
-    <input class="theme" style="display: none;" id="light" type="checkbox">
+    
     <div class="main">
 
         <div class="sec1">
@@ -35,13 +36,13 @@
                 <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
                     <input id="ExcludeSpace" type="checkbox">
                     <label for="ExcludeSpace">
-                        <p>Exclude space</p>
+                        <p class="sec3p" >Exclude space</p>
                     </label>
                 </div>
                 <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
                     <input id="Limit" type="checkbox">
                     <label for="Limit">
-                        <p>Set Character Limit</p>
+                        <p  class="sec3p">Set Character Limit</p>
                     </label>
                 </div>
             </div>
@@ -130,7 +131,7 @@
                 <progress class="density" value="${count}" max=""> </progress>
 
                 <p class="count">${count}</p>
-                (<p class="percentage">${persentage.toFixed(2)}</p>%)
+                <p class="percentage">(${persentage.toFixed(2)}%)</p>
            
         </div>`
         
@@ -145,7 +146,7 @@
 
     theme.addEventListener("change" ,() => {
         if(theme.checked){
-        themeImageLable.innerHTML = `<label style="opacity:0.7;"  class="theme-image-lable" for="light"> <img  style="width: 1.5rem;" src="moonicon.png" alt=""></label>`;
+        themeImageLable.innerHTML = `<label   class="theme-image-lable" for="light"> <img class="moon-img" src="moon.png" alt=""></label>`
         }
         else if(!theme.checked){
         themeImageLable.innerHTML = `<label  class="theme-image-lable" for="light"> <img class="theme-image"  style="width: 1.5rem;" src="sun2.png" alt=""> </label>`
@@ -154,6 +155,26 @@
         themeImageLable.innerHTML = `<label   class="theme-image-lable" for="light"> <img class="theme-image" style="width: 1.5rem;"  src="sun2.png" alt=""> </label>`
         }
     });
+
+const savedTheme = localStorage.getItem('lightTheme');
+if (savedTheme === 'true') {
+    theme.checked = true;
+    themeImageLable.innerHTML = `<label class="theme-image-lable" for="light"> <img style="width: 1.5rem;" src="moon.png" alt=""></label>`;
+} else {
+    theme.checked = false;
+    themeImageLable.innerHTML = `<label class="theme-image-lable" for="light"> <img class="theme-image" style="width: 1.5rem;" src="sun2.png" alt=""> </label>`;
+}
+
+theme.addEventListener("change", () => {
+    if(theme.checked){
+        themeImageLable.innerHTML = `<label class="theme-image-lable" for="light"> <img style="width: 1.5rem;" src="moon.png" alt=""></label>`;
+        localStorage.setItem('lightTheme', 'true');
+    } else {
+        themeImageLable.innerHTML = `<label class="theme-image-lable" for="light"> <img class="theme-image" style="width: 1.5rem;" src="sun2.png" alt=""> </label>`;
+        localStorage.setItem('lightTheme', 'false');
+    }
+});
+
     </script>
 </body>
 </html>
