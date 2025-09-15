@@ -17,10 +17,8 @@
                 <img src="download (1).jpeg" alt="">
                 <h1>Character Counter</h1>
             </div>
-            <div >
-            <button>
-                <label  class="theme-image-lable" for="light"> <img class="theme-image" src="download.jpeg" alt=""> </label>
-            </button>
+            <div class="theme-image-lable">
+                <label   for="light"> <img class="theme-image" style="width: 1.5rem;" src="sun2.png" alt=""> </label>
             </div>
         </div>
 
@@ -94,7 +92,7 @@
                 char.textContent = inputString.length
             }
 
-            let totalword = writenValue.value.replace(/  /g, " ").split(" ").length 
+            let totalword = writenValue.value.replace(/  /g, " ").split(" ").length -1
             words.textContent = totalword
             let time = document.querySelector(".time")
             let readingTime = Math.ceil(totalword / 100)
@@ -137,9 +135,6 @@
         </div>`
         
     }
-
-  
-
     const letterSec = document.querySelector(".letter-group")
     letterSec.innerHTML = html
     
@@ -150,15 +145,15 @@
 
     theme.addEventListener("change" ,() => {
         if(theme.checked){
-        themeImageLable.innerHTML = `<label  class="theme-image-lable" for="light"> <img src="moonicon.png" alt=""></label>`;
+        themeImageLable.innerHTML = `<label style="opacity:0.7;"  class="theme-image-lable" for="light"> <img  style="width: 1.5rem;" src="moonicon.png" alt=""></label>`;
+        }
+        else if(!theme.checked){
+        themeImageLable.innerHTML = `<label  class="theme-image-lable" for="light"> <img class="theme-image"  style="width: 1.5rem;" src="sun2.png" alt=""> </label>`
         }
         else{
-            themeImageLable.innerHTML = `<label  class="theme-image-lable" for="light"> <img class="theme-image" src="download.jpeg" alt=""> </label>`
+        themeImageLable.innerHTML = `<label   class="theme-image-lable" for="light"> <img class="theme-image" style="width: 1.5rem;"  src="sun2.png" alt=""> </label>`
         }
     });
-
-
     </script>
 </body>
-
 </html>
