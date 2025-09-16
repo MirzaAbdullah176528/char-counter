@@ -5,21 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <meta name="description" content="Mary's simple recipe for maple bacon donuts
+           makes a sticky, sweet treat with just a hint
+           of salt that you'll keep coming back for.">
 </head>
 <link rel="stylesheet" href="style.css">
 
 <input class="theme" style="display: none;" id="light" type="checkbox">
+
 <body class="body">
-    
+
     <div class="main">
 
-        <div class="sec1">
-            <div style="display: flex; align-items: center; gap: 1rem;">
-                <img src="download (1).jpeg" alt="">
-                <h1>Character Counter</h1>
-            </div>
-            <div class="theme-image-lable">
-                <label   for="light"> <img class="theme-image" style="width: 1.5rem;" src="sun2.png" alt=""> </label>
+        <div class="nav">
+            <div class="sec1">
+                <div style="display: flex; align-items: center; gap:0rem;">
+                    <img src="logo--.png" alt="">
+                    <h1>Character Counter</h1>
+                </div>
+                <div class="theme-image-lable">
+                    <label for="light"> <img class="theme-image" style="width: 1rem;" src="sun2.png" alt=""> </label>
+                </div>
+
             </div>
         </div>
 
@@ -36,13 +43,13 @@
                 <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
                     <input id="ExcludeSpace" type="checkbox">
                     <label for="ExcludeSpace">
-                        <p class="sec3p" >Exclude space</p>
+                        <p class="sec3p">Exclude space</p>
                     </label>
                 </div>
                 <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
                     <input id="Limit" type="checkbox">
                     <label for="Limit">
-                        <p  class="sec3p">Set Character Limit</p>
+                        <p class="sec3p">Set Character Limit</p>
                     </label>
                 </div>
             </div>
@@ -68,106 +75,138 @@
 
         </div>
 
-<div class="letter-group"></div>
+        <div class="letter-group"></div>
+        <div class="sec5">
+            
+            <div class="sec5a">
+                <h1 class="qa-header">F&Qs</h1>
+                <img src="logo--.png" alt="">
+            </div>
 
-
+        <div class="FAQs">
+            <div class="qa">
+                <h2 id="q1" style="color: burlywood;">1.What is a character counter and how does it work?</h2>
+                <p>A character counter is a simple online tool that calculates the number of characters in your text in
+                    real time. It scans every letter, number, space, and symbol you type or paste into the box, and
+                    instantly shows the total character count. This helps you meet text limits for social media posts,
+                    academic writing, or professional content.</p>
+            </div>
+            <div class="qa">
+                <h2 id="q2" style="color: burlywood;">2. Does the counter include spaces, punctuation, and special characters?</h2>
+                <p>Yes. By default, the character counter includes all visible elements: letters, numbers, spaces,
+                    punctuation marks, emojis, and special characters. This ensures accuracy when preparing text for
+                    platforms with strict limits, such as Twitter or SMS messages.</p>
+            </div>
+            <div class="qa">
+                <h2 id="q3" style="color: burlywood;">3. Is there a difference between character count and word count?</h2>
+                <p>Yes. Character count measures every individual symbol, including spaces and punctuation, while word
+                    count measures the number of complete words in your text. For example, “Hello World” has 11
+                    characters (including the space) but only 2 words. Our tool provides both counts so you can optimize
+                    your content for any requirement.</p>
+            </div>
+            <div class="qa">
+                <h2 id="q4" style="color: burlywood;">4. Can I use the character counter for social media platforms like Twitter, LinkedIn, or Instagram?
+                </h2>
+                <p>Absolutely. The character counter is especially useful for platforms with text restrictions. For
+                    example, Twitter has a 280-character limit, LinkedIn posts allow 3,000 characters, and Instagram
+                    captions allow up to 2,200 characters. Our tool helps you stay within these limits without
+                    guesswork.</p>
+            </div>
+            <div class="qa">
+                <h2 id="q5" style="color: burlywood;">5. Is my text safe when I paste it into the character counter?</h2>
+                <p>Yes. Your privacy is protected because the tool works entirely in your browser. The text you paste is
+                    never stored, uploaded, or shared with any server. This means your content remains 100% safe,
+                    whether it’s personal notes, business documents, or creative writing.</p>
+            </div>
+        </div>
+    </div>
     </div>
 
     <script>
         let themeImageLable = document.querySelector(".theme-image-lable")
-        let theme = document.querySelector(".theme")
-        const writenValue = document.querySelector(".input-field")
-        let char = document.getElementById("totalChar")
-        let excludeSpace = document.getElementById("ExcludeSpace")
-        let words = document.getElementById("totalWords")
-        let Sentence = document.getElementById("totalSentence")
-        function func1() {
-            const inputString = writenValue.value
-            let newInputString
-            if (excludeSpace.checked) {
-                newInputString = inputString.replace(/ /g, "")
-                char.textContent = newInputString.length
-            }
-            else {
-                newInputString = inputString
-                char.textContent = inputString.length
-            }
+let theme = document.querySelector(".theme")
+const writenValue = document.querySelector(".input-field")
+let char = document.getElementById("totalChar")
+let excludeSpace = document.getElementById("ExcludeSpace")
+let words = document.getElementById("totalWords")
+let Sentence = document.getElementById("totalSentence")
 
-            let totalword = writenValue.value.replace(/  /g, " ").split(" ").length -1
-            words.textContent = totalword
-            let time = document.querySelector(".time")
-            let readingTime = Math.ceil(totalword / 100)
-            time.textContent = readingTime;
-
-            let totalSentence = writenValue.value.split(".").length -1
-            Sentence.textContent = totalSentence
-
-            const lowered = inputString.toLowerCase()
-            const charCountMap = {}
-            let totalLetters = 0;
-            for (let i = 0; i < lowered.length; i++) {
-                const code = lowered.charCodeAt(i)
-                const letter = lowered[i]
-                if (code >= 97 && code <= 122) {
-                    totalLetters++;
-                    charCountMap[letter] = (charCountMap[letter] || 0) + 1
-                }
-            }
-
-
-            let top = Object.entries(charCountMap)
-            top.sort((a, b) => b[1] - a[1]);
-            let top5 = top.slice(0, 5).map(item => item[0])
-
-            let html =''
-            for(const letter of top5){
-    const count = charCountMap[letter]
-    const persentage = ((count/totalLetters)*100)
+function func1() {
+    const inputString = writenValue.value
+    let newInputString
+    if (excludeSpace.checked) {
+        newInputString = inputString.replace(/ /g, "")
+        char.textContent = newInputString.length
+    }
+    else {
+        newInputString = inputString
+        char.textContent = inputString.length
+    }
+    let totalword = writenValue.value.replace(/  /g, " ").split(" ").length - 1
+    words.textContent = totalword
+    let time = document.querySelector(".time")
+    let readingTime = Math.ceil(totalword / 100)
+    time.textContent = readingTime;
+    let totalSentence = writenValue.value.split(".").length - 1
+    Sentence.textContent = totalSentence
+    const lowered = inputString.toLowerCase()
+    const charCountMap = {}
+    let totalLetters = 0;
+    for (let i = 0; i < lowered.length; i++) {
+        const code = lowered.charCodeAt(i)
+        const letter = lowered[i]
+        if (code >= 97 && code <= 122) {
+            totalLetters++;
+            charCountMap[letter] = (charCountMap[letter] || 0) + 1
+        }
+    }
+    let top = Object.entries(charCountMap)
+    top.sort((a, b) => b[1] - a[1]);
+    let top5 = top.slice(0, 5).map(item => item[0])
+    let html = ''
+    for (const letter of top5) {
+        const count = charCountMap[letter]
+        const persentage = ((count / totalLetters) * 100)
+        html += `
+<div class="letter-section">
+    
+        <p class="letter">${letter}</p>
+        <progress class="density" value="${count}" max=""> </progress>
+        <p class="count">${count}</p>
+        <p class="percentage">(${persentage.toFixed(2)}%)</p>
    
-                html+=`
-        <div class="letter-section">
-            
-                <p class="letter">${letter}</p>
-                <progress class="density" value="${count}" max=""> </progress>
-
-                <p class="count">${count}</p>
-                <p class="percentage">(${persentage.toFixed(2)}%)</p>
-           
-        </div>`
-        
+</div>`
     }
     const letterSec = document.querySelector(".letter-group")
     letterSec.innerHTML = html
-    
 }
-        writenValue.addEventListener("input", func1)
 
+writenValue.addEventListener("input", func1)
 
-
-    theme.addEventListener("change" ,() => {
-        if(theme.checked){
-        themeImageLable.innerHTML = `<label   class="theme-image-lable" for="light"> <img class="moon-img" src="moon.png" alt=""></label>`
-        }
-        else if(!theme.checked){
-        themeImageLable.innerHTML = `<label  class="theme-image-lable" for="light"> <img class="theme-image"  style="width: 1.5rem;" src="sun2.png" alt=""> </label>`
-        }
-        else{
-        themeImageLable.innerHTML = `<label   class="theme-image-lable" for="light"> <img class="theme-image" style="width: 1.5rem;"  src="sun2.png" alt=""> </label>`
-        }
-    });
+theme.addEventListener("change", () => {
+    if (theme.checked) {
+        themeImageLable.innerHTML = `<label   class="theme-image-lable" for="light"> <img class="moon-img" style="width: 0.05rem;" src="moon.png" alt=""></label>`
+    }
+    else if (!theme.checked) {
+        themeImageLable.innerHTML = `<label  class="theme-image-lable" for="light"> <img class="theme-image"  style="width: 1rem;" src="sun2.png" alt=""> </label>`
+    }
+    else {
+        themeImageLable.innerHTML = `<label   class="theme-image-lable" for="light"> <img class="theme-image" style="width: 1rem;"  src="sun2.png" alt=""> </label>`
+    }
+});
 
 const savedTheme = localStorage.getItem('lightTheme');
 if (savedTheme === 'true') {
     theme.checked = true;
-    themeImageLable.innerHTML = `<label class="theme-image-lable" for="light"> <img style="width: 1.5rem;" src="moon.png" alt=""></label>`;
+    themeImageLable.innerHTML = `<label class="theme-image-lable" for="light"> <img style="width: 1.1rem;" src="moon.png" alt=""></label>`;
 } else {
     theme.checked = false;
     themeImageLable.innerHTML = `<label class="theme-image-lable" for="light"> <img class="theme-image" style="width: 1.5rem;" src="sun2.png" alt=""> </label>`;
 }
 
 theme.addEventListener("change", () => {
-    if(theme.checked){
-        themeImageLable.innerHTML = `<label class="theme-image-lable" for="light"> <img style="width: 1.5rem;" src="moon.png" alt=""></label>`;
+    if (theme.checked) {
+        themeImageLable.innerHTML = `<label class="theme-image-lable" for="light"> <img style="width: 1.1rem;" src="moon.png" alt=""></label>`;
         localStorage.setItem('lightTheme', 'true');
     } else {
         themeImageLable.innerHTML = `<label class="theme-image-lable" for="light"> <img class="theme-image" style="width: 1.5rem;" src="sun2.png" alt=""> </label>`;
@@ -175,6 +214,19 @@ theme.addEventListener("change", () => {
     }
 });
 
+document.querySelectorAll('.qa').forEach((qaItem) => {
+    const question = qaItem.querySelector('h2');
+    const answer = qaItem.querySelector('p');
+    
+    question.addEventListener('click', () => {
+        if (answer.style.display === 'block') {
+            answer.style.display = 'none';
+        } else {
+            answer.style.display = 'block';
+        }
+    });
+});
     </script>
 </body>
+
 </html>
